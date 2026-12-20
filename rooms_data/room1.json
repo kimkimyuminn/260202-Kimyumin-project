@@ -1,0 +1,604 @@
+{
+  "problems": [
+    {
+      "id": "r1-l1-1",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "2조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 2,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l2-2",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "3조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 3,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l3-3",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "4조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 4,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l1-4",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "5조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 5,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l2-5",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "6조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 6,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l3-6",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "7조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 7,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l1-7",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "8조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 8,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l2-8",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "9조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 9,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l3-9",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "10조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 10,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l1-10",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "2조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 2,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l2-11",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "3조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 3,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l3-12",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "4조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 4,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l1-13",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "5조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 5,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l2-14",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "6조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 6,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l3-15",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "7조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 7,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l1-16",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "8조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 8,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l2-17",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "9조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 9,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l3-18",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "10조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 10,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l1-19",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "2조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 2,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l2-20",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "3조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 3,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l3-21",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "4조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 4,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l1-22",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 1,
+      "prompt_parts": [
+        "5조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 5,
+        "equal": true
+      }
+    },
+    {
+      "id": "r1-l2-23",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 2,
+      "prompt_parts": [
+        "6조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "no",
+      "wrong_patterns": [
+        {
+          "value": "yes",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 6,
+        "equal": false
+      }
+    },
+    {
+      "id": "r1-l3-24",
+      "room": 1,
+      "type": "equal_or_not",
+      "level": 3,
+      "prompt_parts": [
+        "7조각이 모두 똑같은 크기일까?"
+      ],
+      "answer": "yes",
+      "wrong_patterns": [
+        {
+          "value": "no",
+          "tag": "UNEQUAL_PARTS_OK"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "parts": 7,
+        "equal": true
+      }
+    }
+  ]
+}

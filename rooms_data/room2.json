@@ -1,0 +1,628 @@
+{
+  "problems": [
+    {
+      "id": "r2-l1-1",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 2조각 중 1조각을 나타내 볼까?"
+      ],
+      "answer": "1/2",
+      "wrong_patterns": [
+        {
+          "value": "2/1",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 1,
+        "den": 2,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-2",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 3조각 중 1조각을 나타내 볼까?"
+      ],
+      "answer": "1/3",
+      "wrong_patterns": [
+        {
+          "value": "3/1",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 1,
+        "den": 3,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-3",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 3조각 중 2조각을 나타내 볼까?"
+      ],
+      "answer": "2/3",
+      "wrong_patterns": [
+        {
+          "value": "3/2",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 2,
+        "den": 3,
+        "shape": "pizza"
+      }
+    },
+    {
+      "id": "r2-l1-4",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 4조각 중 3조각을 나타내 볼까?"
+      ],
+      "answer": "3/4",
+      "wrong_patterns": [
+        {
+          "value": "4/3",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 3,
+        "den": 4,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-5",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 5조각 중 2조각을 나타내 볼까?"
+      ],
+      "answer": "2/5",
+      "wrong_patterns": [
+        {
+          "value": "5/2",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 2,
+        "den": 5,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-6",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 5조각 중 4조각을 나타내 볼까?"
+      ],
+      "answer": "4/5",
+      "wrong_patterns": [
+        {
+          "value": "5/4",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 4,
+        "den": 5,
+        "shape": "pizza"
+      }
+    },
+    {
+      "id": "r2-l1-7",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 6조각 중 1조각을 나타내 볼까?"
+      ],
+      "answer": "1/6",
+      "wrong_patterns": [
+        {
+          "value": "6/1",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 1,
+        "den": 6,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-8",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 6조각 중 5조각을 나타내 볼까?"
+      ],
+      "answer": "5/6",
+      "wrong_patterns": [
+        {
+          "value": "6/5",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 5,
+        "den": 6,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-9",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 7조각 중 3조각을 나타내 볼까?"
+      ],
+      "answer": "3/7",
+      "wrong_patterns": [
+        {
+          "value": "7/3",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 3,
+        "den": 7,
+        "shape": "pizza"
+      }
+    },
+    {
+      "id": "r2-l1-10",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 7조각 중 6조각을 나타내 볼까?"
+      ],
+      "answer": "6/7",
+      "wrong_patterns": [
+        {
+          "value": "7/6",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 6,
+        "den": 7,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-11",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 8조각 중 2조각을 나타내 볼까?"
+      ],
+      "answer": "2/8",
+      "wrong_patterns": [
+        {
+          "value": "8/2",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 2,
+        "den": 8,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-12",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 8조각 중 7조각을 나타내 볼까?"
+      ],
+      "answer": "7/8",
+      "wrong_patterns": [
+        {
+          "value": "8/7",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 7,
+        "den": 8,
+        "shape": "pizza"
+      }
+    },
+    {
+      "id": "r2-l1-13",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 9조각 중 4조각을 나타내 볼까?"
+      ],
+      "answer": "4/9",
+      "wrong_patterns": [
+        {
+          "value": "9/4",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 4,
+        "den": 9,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-14",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 9조각 중 8조각을 나타내 볼까?"
+      ],
+      "answer": "8/9",
+      "wrong_patterns": [
+        {
+          "value": "9/8",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 8,
+        "den": 9,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-15",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 10조각 중 5조각을 나타내 볼까?"
+      ],
+      "answer": "5/10",
+      "wrong_patterns": [
+        {
+          "value": "10/5",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 5,
+        "den": 10,
+        "shape": "pizza"
+      }
+    },
+    {
+      "id": "r2-l1-16",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 10조각 중 9조각을 나타내 볼까?"
+      ],
+      "answer": "9/10",
+      "wrong_patterns": [
+        {
+          "value": "10/9",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 9,
+        "den": 10,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-17",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 4조각 중 1조각을 나타내 볼까?"
+      ],
+      "answer": "1/4",
+      "wrong_patterns": [
+        {
+          "value": "4/1",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 1,
+        "den": 4,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-18",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 6조각 중 2조각을 나타내 볼까?"
+      ],
+      "answer": "2/6",
+      "wrong_patterns": [
+        {
+          "value": "6/2",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 2,
+        "den": 6,
+        "shape": "pizza"
+      }
+    },
+    {
+      "id": "r2-l1-19",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 8조각 중 3조각을 나타내 볼까?"
+      ],
+      "answer": "3/8",
+      "wrong_patterns": [
+        {
+          "value": "8/3",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 3,
+        "den": 8,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-20",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 9조각 중 5조각을 나타내 볼까?"
+      ],
+      "answer": "5/9",
+      "wrong_patterns": [
+        {
+          "value": "9/5",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 5,
+        "den": 9,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-21",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 5조각 중 1조각을 나타내 볼까?"
+      ],
+      "answer": "1/5",
+      "wrong_patterns": [
+        {
+          "value": "5/1",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 1,
+        "den": 5,
+        "shape": "pizza"
+      }
+    },
+    {
+      "id": "r2-l1-22",
+      "room": 2,
+      "type": "color_it",
+      "level": 1,
+      "prompt_parts": [
+        "똑같이 나눈 10조각 중 3조각을 나타내 볼까?"
+      ],
+      "answer": "3/10",
+      "wrong_patterns": [
+        {
+          "value": "10/3",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 3,
+        "den": 10,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "r2-l2-23",
+      "room": 2,
+      "type": "read_aloud",
+      "level": 2,
+      "prompt_parts": [
+        "똑같이 나눈 7조각 중 4조각을 나타내 볼까?"
+      ],
+      "answer": "4/7",
+      "wrong_patterns": [
+        {
+          "value": "7/4",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 4,
+        "den": 7,
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "r2-l3-24",
+      "room": 2,
+      "type": "read_picture",
+      "level": 3,
+      "prompt_parts": [
+        "똑같이 나눈 10조각 중 7조각을 나타내 볼까?"
+      ],
+      "answer": "7/10",
+      "wrong_patterns": [
+        {
+          "value": "10/7",
+          "tag": "SWAP_NUM_DEN"
+        }
+      ],
+      "hints": [
+        "전체를 먼저 살펴볼까?",
+        "그림에서 같은 크기의 조각을 찾아보자.",
+        "조각을 하나씩 세어 다시 골라 볼까?"
+      ],
+      "payload": {
+        "num": 7,
+        "den": 10,
+        "shape": "pizza"
+      }
+    }
+  ]
+}
